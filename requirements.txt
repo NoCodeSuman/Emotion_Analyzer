@@ -1,0 +1,8 @@
+streamlit
+deepface
+opencv-python-headless
+easyocr
+transformers
+torch
+Pillow
+numpy
